@@ -4,6 +4,7 @@
 node_modules/
 
 # Expo
+.env
 .expo/
 dist/
 web-build/
@@ -36,7 +37,7 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
-app-example
+zapp-example
 
 # generated native folders
 /ios
